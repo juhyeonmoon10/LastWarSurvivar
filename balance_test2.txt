@@ -1,0 +1,68 @@
+﻿
+
+=== STAGE 5 ===
+[Z: -60] WEAPON UPGRADE to AK47. DPS is now 560
+[Z: -120] GATE (+100). Troops updated to 156
+[Z: -200] BIG WAVE (Total HP 3500). Player DMG: 3753.8. Survived? YES
+[Z: -280] BARREL (HP 1000). Troops updated to 406
+[Z: -440] GATE (x3). Troops updated to 1218
+[Z: -520] BIG WAVE (Total HP 3000). Player DMG: 29308.1. Survived? YES
+[Z: -620] BOSS GUARDS (HP 20000). Player DMG: 31262.0. Survived? YES
+[Z: -680] BOSS (HP 20000). Player DMG: 24838.7. Survived? YES
+
+
+=== STAGE 6 ===
+[Z: -70] WEAPON UPGRADE to AK47. DPS is now 730
+[Z: -150] MID-BOSS (HP 2000). Player DMG: 1703.3. Survived? NO
+[Z: -250] GATE (x2). Troops updated to 146
+[Z: -350] BARREL (HP 2500). Troops updated to 546
+[Z: -450] BIG WAVE (Total HP 6000). Player DMG: 13138.1. Survived? YES
+[Z: -550] GATE (x3). Troops updated to 1638
+[Z: -680] BOSS GUARDS (HP 24000). Player DMG: 42042.0. Survived? YES
+[Z: -730] BOSS (HP 25000). Player DMG: 24838.7. Survived? NO
+
+
+=== STAGE 7 ===
+[Z: -40] WEAPON UPGRADE to AK47. DPS is now 930
+[Z: -80] GATE (+200). Troops updated to 293
+[Z: -180] BIG WAVE (Total HP 4500). Player DMG: 7050.3. Survived? YES
+[Z: -280] MID-BOSS (HP 6000). Player DMG: 6836.7. Survived? YES
+   -> GATLING UPGRADE acquired
+[Z: -400] BARREL (HP 5000). Troops updated to 893
+[Z: -520] GATE (x3). Troops updated to 2679
+[Z: -650] BIG WAVE (Total HP 8000). Player DMG: 257853.8. Survived? YES
+[Z: -740] BOSS GUARDS (HP 40000). Player DMG: 275044.0. Survived? YES
+[Z: -790] BOSS (HP 35000). Player DMG: 99354.8. Survived? YES
+
+
+=== STAGE 8 ===
+[Z: -100] WEAPON UPGRADE to AK47. DPS is now 1130
+[Z: -200] BIG WAVE (Total HP 3000). Player DMG: 2719.1. Survived? NO
+[Z: -320] GATE (x3). Troops updated to 252
+[Z: -450] MID-BOSS (HP 10000). Player DMG: 5844.6. Survived? NO
+[Z: -580] BARREL (HP 8000). Troops updated to 1252
+[Z: -720] BIG WAVE (Total HP 12500). Player DMG: 30126.3. Survived? YES
+[Z: -790] BOSS GUARDS (HP 60000). Player DMG: 32134.7. Survived? NO
+[Z: -840] BOSS (HP 50000). Player DMG: 24838.7. Survived? NO
+
+
+=== STAGE 9 ===
+[Z: -50] WEAPON UPGRADE to AK47. DPS is now 1350
+[Z: -100] GATE (x2.5). Troops updated to 337
+[Z: -250] MID-BOSS (HP 9000). Player DMG: 7722.9. Survived? NO
+[Z: -400] BARREL (HP 12000). Troops updated to 1837
+[Z: -550] BIG WAVE (Total HP 45000). Player DMG: 44202.8. Survived? NO
+[Z: -700] GATE (x4). Troops updated to 7028
+[Z: -850] BOSS GUARDS (HP 120000). Player DMG: 180385.3. Survived? YES
+[Z: -890] BOSS (HP 80000). Player DMG: 24838.7. Survived? NO
+
+
+=== STAGE 10 ===
+[Z: -100] WEAPON UPGRADE to AK47. DPS is now 1580
+[Z: -200] GATE (x5). Troops updated to 790
+[Z: -350] MID-BOSS (HP 20000). Player DMG: 17891.2. Survived? NO
+[Z: -550] BARREL (HP 25000). Troops updated to 3790
+[Z: -750] BIG WAVE (Total HP 40000). Player DMG: 91196.9. Survived? YES
+[Z: -1000] BOSS GUARDS (HP 300000). Player DMG: 97276.7. Survived? NO
+[Z: -1080] BOSS (HP 150000). Player DMG: 24838.7. Survived? NO
+

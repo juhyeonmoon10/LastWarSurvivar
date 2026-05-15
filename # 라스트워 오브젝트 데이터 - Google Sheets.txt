@@ -1,0 +1,4 @@
+# 라스트워 오브젝트 데이터 - Google Sheets
+
+[로그인](https://accounts.google.com/ServiceLogin?service=wise&passive=1209600&osid=1&continue=https://docs.google.com/spreadsheets/d/1J8QH4t0kDJNmkQAiOaL93fa0e91u2wSeFnZjLq_xbCg/edit?usp%3Dsharing&followup=https://docs.google.com/spreadsheets/d/1J8QH4t0kDJNmkQAiOaL93fa0e91u2wSeFnZjLq_xbCg/edit?usp%3Dsharing&ltmpl=sheets&ec=GAZAmwI)
+[면책사항](http://www.google.com/googlefinance/disclaimer/)
