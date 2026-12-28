@@ -1,3 +1,8 @@
 __pycache__/
 *.zip
 *.log
+
+# Local environment files
+.env
+.env.*
+!.env.example
